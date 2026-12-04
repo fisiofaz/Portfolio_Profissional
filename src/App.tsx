@@ -1,25 +1,11 @@
 import { ArrowDown, Mail } from "lucide-react";
+import Header from "./components/Header";
 
 function App() {
   return (
     <main id="inicio" className="min-h-screen bg-slate-950 text-white">
-      <header className="border-b border-white/10">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
-          <a href="#inicio" className="text-xl font-bold">
-            Fábio<span className="text-cyan-400">.</span>
-          </a>
-
-          <a
-            href="https://github.com/fisiofaz"
-            target="_blank"
-            rel="noreferrer"
-            aria-label="GitHub"
-            className="text-slate-400 transition hover:text-cyan-400"
-          >
-            <span className="text-lg font-bold">GH</span>
-          </a>
-        </div>
-      </header>
+      
+      <Header />
 
       <section className="mx-auto flex min-h-[85vh] max-w-7xl items-center px-6 py-20">
         <div className="max-w-3xl">
