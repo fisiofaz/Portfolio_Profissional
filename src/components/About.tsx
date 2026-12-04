@@ -26,7 +26,7 @@ function About() {
 
           <p className="text-lg leading-relaxed text-slate-300">
             Sou graduado em Análise e Desenvolvimento de Sistemas pela Estácio
-            de Sá, com formação concluída em julho de 2024 e graduado em Desenvolvimento Full Stack Java pela Escola de Tecnologia +Prati. Venho desenvolvendo
+            de Sá, com formação concluída em julho de 2024, graduado em Desenvolvimento Full Stack Java pela Escola de Tecnologia +Prati e graduado em Salesforce pela Corporação Salesforce. Venho desenvolvendo
             projetos práticos e ampliando meus conhecimentos em Java, Node.js,
             React, TypeScript e PostgreSQL, buscando oportunidades para
             contribuir com soluções tecnológicas como Desenvolvedor Full Stack.
