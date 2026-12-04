@@ -1,10 +1,12 @@
 import { ArrowDown, Mail } from "lucide-react";
+
 import Header from "./components/Header";
+import About from "./components/About";
 
 function App() {
   return (
     <main id="inicio" className="min-h-screen bg-slate-950 text-white">
-      
+
       <Header />
 
       <section className="mx-auto flex min-h-[85vh] max-w-7xl items-center px-6 py-20">
@@ -47,6 +49,8 @@ function App() {
           </div>
         </div>
       </section>
+
+      <About />
     </main>
   );
 }
