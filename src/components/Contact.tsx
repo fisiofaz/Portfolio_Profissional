@@ -1,3 +1,40 @@
+import {
+  Mail,
+  MessageCircle,
+  ExternalLink,
+} from "lucide-react";
+
+const contacts = [
+  {
+    title: "E-mail",
+    description: "dev.fabiozatta@gmail.com",
+    href: "mailto:dev.fabiozatta@gmail.com",
+    icon: Mail,
+    external: false,
+  },
+  {
+    title: "LinkedIn",
+    description: "Meu perfil profissional",
+    href: "https://www.linkedin.com/in/fabiozatta-dweb/",
+    icon: ExternalLink,
+    external: true,
+  },
+  {
+    title: "GitHub",
+    description: "Conheça meus projetos",
+    href: "https://github.com/fisiofaz",
+    icon: ExternalLink,
+    external: true,
+  },
+  {
+    title: "WhatsApp",
+    description: "(55) 98406-1553",
+    href: "https://wa.me/5555984061553",
+    icon: MessageCircle,
+    external: true,
+  },
+];
+
 function Contact() {
   return (
     <section id="contato" className="bg-slate-900 px-6 py-24 text-white">
@@ -18,45 +55,39 @@ function Contact() {
         </div>
 
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          <a
-            href="mailto:dev.fabiozatta@gmail.com"
-            className="rounded-2xl border border-slate-700 bg-slate-950 p-6 transition hover:-translate-y-1 hover:border-cyan-400"
-          >
-            <h3 className="mb-3 text-lg font-bold text-cyan-400">E-mail</h3>
-            <p className="break-all text-sm text-slate-300">
-              dev.fabiozatta@gmail.com
-            </p>
-          </a>
+          {contacts.map((contact) => {
+            const Icon = contact.icon;
 
-          <a
-            href="https://www.linkedin.com/in/fabiozatta-dweb/"
-            target="_blank"
-            rel="noreferrer"
-            className="rounded-2xl border border-slate-700 bg-slate-950 p-6 transition hover:-translate-y-1 hover:border-cyan-400"
-          >
-            <h3 className="mb-3 text-lg font-bold text-cyan-400">LinkedIn</h3>
-            <p className="text-sm text-slate-300">Meu perfil profissional</p>
-          </a>
+            return (
+              <a
+                key={contact.title}
+                href={contact.href}
+                target={contact.external ? "_blank" : undefined}
+                rel={contact.external ? "noopener noreferrer" : undefined}
+                className="group rounded-2xl border border-slate-700 bg-slate-950 p-6 transition duration-300 hover:-translate-y-1 hover:border-cyan-400"
+              >
+                <div className="mb-5 flex items-center justify-between">
+                  <Icon
+                    size={28}
+                    className="text-cyan-400 transition group-hover:scale-110"
+                  />
 
-          <a
-            href="https://github.com/fisiofaz"
-            target="_blank"
-            rel="noreferrer"
-            className="rounded-2xl border border-slate-700 bg-slate-950 p-6 transition hover:-translate-y-1 hover:border-cyan-400"
-          >
-            <h3 className="mb-3 text-lg font-bold text-cyan-400">GitHub</h3>
-            <p className="text-sm text-slate-300">Conheça meus projetos</p>
-          </a>
+                  <ExternalLink
+                    size={18}
+                    className="text-slate-500 transition group-hover:text-cyan-400"
+                  />
+                </div>
 
-          <a
-            href="https://wa.me/5555984061553"
-            target="_blank"
-            rel="noreferrer"
-            className="rounded-2xl border border-slate-700 bg-slate-950 p-6 transition hover:-translate-y-1 hover:border-cyan-400"
-          >
-            <h3 className="mb-3 text-lg font-bold text-cyan-400">WhatsApp</h3>
-            <p className="text-sm text-slate-300">(55) 98406-1553</p>
-          </a>
+                <h3 className="mb-3 text-lg font-bold text-cyan-400">
+                  {contact.title}
+                </h3>
+
+                <p className="break-all text-sm text-slate-300">
+                  {contact.description}
+                </p>
+              </a>
+            );
+          })}
         </div>
       </div>
     </section>
