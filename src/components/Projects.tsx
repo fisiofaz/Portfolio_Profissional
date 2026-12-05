@@ -20,6 +20,11 @@ function Projects() {
 
         <div className="grid gap-8">
           <div className="overflow-hidden rounded-2xl border border-slate-700 bg-slate-950">
+            <img
+              src="/images/projects/cleanstock-dashboard.png"
+              alt="Dashboard do sistema CleanStock"
+              className="h-auto w-full border-b border-slate-700 object-cover"
+            />
             <div className="p-8">
               <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
                 <h3 className="text-2xl font-bold text-white">CleanStock</h3>
@@ -85,10 +90,15 @@ function Projects() {
           </div>
 
           <div className="overflow-hidden rounded-2xl border border-slate-700 bg-slate-950">
+            <img
+              src="/images/projects/gtp-dashboard.png"
+              alt="Tela principal do sistema GTP — Gestão de Territórios e Publicações"
+              className="h-auto w-full border-b border-slate-700 object-cover"
+            />
             <div className="p-8 gap-10 ">
               <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
                 <h3 className="text-2xl font-bold text-white">
-                  GPT — Gestão de Publicações e Territórios
+                  GTP — Gestão de Territórios e Publicações
                 </h3>
 
                 <span className="rounded-full bg-cyan-400/10 px-4 py-1 text-sm font-medium text-cyan-400">
@@ -157,6 +167,11 @@ function Projects() {
           </div>
 
           <div className="overflow-hidden rounded-2xl border border-slate-700 bg-slate-950">
+            <img
+              src="/images/projects/colih-dashboard.png"
+              alt="Tela principal do sistema COLIH Gestão"
+              className="h-auto w-full border-b border-slate-700 object-cover"
+            />
             <div className="p-8 gap-10 ">
               <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
                 <h3 className="text-2xl font-bold text-white">COLIH Gestão</h3>
