@@ -12,8 +12,9 @@ function Skills() {
           </h2>
 
           <p className="text-lg leading-relaxed text-slate-300">
-            Tecnologias e ferramentas que utilizo nos estudos e projetos de
-            desenvolvimento Full Stack.
+            Tecnologias e ferramentas utilizadas no desenvolvimento de
+            aplicações Full Stack, abrangendo soluções back-end, front-end,
+            bancos de dados e plataformas corporativas.
           </p>
         </div>
 
@@ -23,6 +24,8 @@ function Skills() {
 
             <ul className="space-y-3 text-slate-300">
               <li>Java</li>
+              <li>Spring Boot</li>
+              <li>Spring Security</li>
               <li>Node.js</li>
               <li>Express</li>
               <li>Ruby</li>
@@ -34,6 +37,10 @@ function Skills() {
 
             <ul className="space-y-3 text-slate-300">
               <li>React</li>
+              <li>Next.js</li>
+              <li>Tailwind CSS</li>
+              <li>Bootstrap</li>
+              <li>Material UI</li>
               <li>TypeScript</li>
               <li>JavaScript</li>
               <li>HTML5</li>
@@ -49,6 +56,8 @@ function Skills() {
             <ul className="space-y-3 text-slate-300">
               <li>PostgreSQL</li>
               <li>Prisma</li>
+              <li>Flyway</li>
+              <li>Docker</li>
               <li>Git</li>
               <li>GitHub</li>
             </ul>
