@@ -23,7 +23,7 @@ function Projects() {
             <img
               src="/images/projects/cleanstock-dashboard.png"
               alt="Dashboard do sistema CleanStock"
-              className="h-auto w-full border-b border-slate-700 object-cover"
+              className="aspect-video w-full border-b border-slate-700 bg-slate-900 object-contain"
             />
             <div className="p-8">
               <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
@@ -93,7 +93,7 @@ function Projects() {
             <img
               src="/images/projects/gtp-dashboard.png"
               alt="Tela principal do sistema GTP — Gestão de Territórios e Publicações"
-              className="h-auto w-full border-b border-slate-700 object-cover"
+              className="aspect-video w-full border-b border-slate-700 bg-slate-900 object-contain"
             />
             <div className="p-8 gap-10 ">
               <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
@@ -170,7 +170,7 @@ function Projects() {
             <img
               src="/images/projects/colih-dashboard.png"
               alt="Tela principal do sistema COLIH Gestão"
-              className="h-auto w-full border-b border-slate-700 object-cover"
+              className="aspect-video w-full border-b border-slate-700 bg-slate-900 object-contain"
             />
             <div className="p-8 gap-10 ">
               <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
