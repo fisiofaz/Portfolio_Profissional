@@ -12,7 +12,7 @@ function About() {
           <p className="mb-4 text-lg leading-relaxed text-slate-300">
             Após mais de duas décadas de experiência na área da Fisioterapia,
             decidi transformar um antigo interesse pela tecnologia em uma nova
-            trajetória profissional. Essa mudança representa a união da minha
+            trajetória profissional. Essa transição representa a união da minha
             experiência profissional com a vontade constante de aprender,
             evoluir e enfrentar novos desafios.
           </p>
@@ -26,10 +26,13 @@ function About() {
 
           <p className="text-lg leading-relaxed text-slate-300">
             Sou graduado em Análise e Desenvolvimento de Sistemas pela Estácio
-            de Sá, com formação concluída em julho de 2024, graduado em Desenvolvimento Full Stack Java pela Escola de Tecnologia +Prati e graduado em Salesforce pela Corporação Salesforce. Venho desenvolvendo
-            projetos práticos e ampliando meus conhecimentos em Java, Node.js,
-            React, TypeScript e PostgreSQL, buscando oportunidades para
-            contribuir com soluções tecnológicas como Desenvolvedor Full Stack.
+            de Sá, com formação concluída em julho de 2024. Também concluí
+            formações em Desenvolvimento Full Stack Java, pela Escola de
+            Tecnologia +Prati, e em Desenvolvimento Salesforce, pela Corporação
+            Salesforce. Venho desenvolvendo projetos práticos e ampliando meus
+            conhecimentos em Java, Node.js, React, TypeScript e PostgreSQL,
+            buscando oportunidades para contribuir com soluções tecnológicas
+            como Desenvolvedor Full Stack.
           </p>
         </div>
       </div>
