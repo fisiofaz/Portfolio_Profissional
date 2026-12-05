@@ -155,6 +155,69 @@ function Projects() {
               </div>
             </div>
           </div>
+
+          <div className="overflow-hidden rounded-2xl border border-slate-700 bg-slate-950">
+            <div className="p-8 gap-10 ">
+              <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
+                <h3 className="text-2xl font-bold text-white">COLIH Gestão</h3>
+
+                <span className="rounded-full bg-cyan-400/10 px-4 py-1 text-sm font-medium text-cyan-400">
+                  Full Stack
+                </span>
+              </div>
+
+              <p className="mb-6 leading-relaxed text-slate-300">
+                Sistema de gerenciamento de informações para a Comissão de
+                Ligação com Hospitais (Centro Oeste Gaúcha). O objetivo é
+                facilitar o cadastro, busca e atualização de dados de médicos
+                cooperadores e membros da equipe.
+              </p>
+
+              <div className="mb-8">
+                <h4 className="mb-3 font-semibold text-white">
+                  Tecnologias utilizadas
+                </h4>
+
+                <div className="flex flex-wrap gap-2">
+                  {[
+                    "Next.js",
+                    "TypeScript",
+                    "Tailwind CSS",
+                    "Prisma",
+                    "Flyway",
+                    "PostgreSQL",
+                  ].map((technology) => (
+                    <span
+                      key={technology}
+                      className="rounded-lg border border-slate-700 px-3 py-2 text-sm text-slate-300"
+                    >
+                      {technology}
+                    </span>
+                  ))}
+                </div>
+              </div>
+
+              <div className="flex flex-wrap gap-4">
+                <a
+                  href="https://github.com/fisiofaz/colih-gestao"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="rounded-lg bg-cyan-500 px-5 py-3 font-semibold text-slate-950 transition hover:bg-cyan-400"
+                >
+                  Ver código no GitHub
+                </a>
+
+                <a
+                  href="https://colih-gestao.vercel.app/"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="rounded-lg border border-slate-600 px-5 py-3 font-semibold text-white transition hover:border-cyan-400 hover:text-cyan-400"
+                >
+                  Ver demonstração
+                </a>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
