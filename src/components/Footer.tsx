@@ -18,7 +18,7 @@ function Footer() {
           <a
             href="https://github.com/fisiofaz"
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
             className="text-sm text-slate-300 transition hover:text-cyan-400"
           >
             GitHub
@@ -27,7 +27,7 @@ function Footer() {
           <a
             href="https://www.linkedin.com/in/fabiozatta-dweb/"
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
             className="text-sm text-slate-300 transition hover:text-cyan-400"
           >
             LinkedIn
